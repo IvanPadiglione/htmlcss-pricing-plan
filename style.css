@@ -145,3 +145,18 @@ li {
     font-size: 22px;
     text-align: center;
 }
+
+.viola {
+    background-color: #6500ff;
+    color: white;
+}
+
+.viola .sottotitolo,
+.viola .mese {
+    color: white;
+}
+
+.viola button {
+    background-color: white;
+    color: #6500ff;
+}

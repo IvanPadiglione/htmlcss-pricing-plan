@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.contenitore {
+    max-width: 1002px;
+    margin: 0 auto;
+    padding: 27px;
+}
+
+.intestazione {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 27px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.sottotitolo {
+    color: gray;
+    font-size: 13px;
+}
+
+.selettore {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    color: gray;
+    font-size: 13px;
+}
+
+.interruttore {
+    display: flex;
+    width: 27px;
+    height: 17px;
+    padding: 2px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.pallino {
+    width: 11px;
+    height: 11px;
+    border: 1px solid gray;
+    border-radius: 50%;
+}
+
+.acceso {
+    justify-content: flex-end;
+    background-color: black;
+    border-color: black;
+}
+
+.acceso .pallino {
+    background-color: white;
+    border-color: white;
+}
